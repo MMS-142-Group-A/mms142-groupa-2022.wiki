@@ -1,1 +1,3 @@
-Welcome to the mms142-groupa-2022 wiki!
+# What is E-Commerce?
+
+# How does it work?
