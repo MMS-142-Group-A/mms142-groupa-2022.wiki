@@ -30,11 +30,8 @@ C2G E-Commerce refers to the consumer-to-government business model. This type of
 # Advantages and Disadvantages
 ## Advantages
 ### 1. Larger Market - E-commerce allows a business to tap into a larger market than a local market. Especially in the age of Globalization. Wherein one can have foreign goods delivered to their doorstep throughout the globe. 
-
 ### 2. Personalized Marketing - E-Commerce allows the personalization of content viewed by consumers. Recommendations of products based on prior inquiries and personalized messaging are examples of personalized marketing.
-
 ### 3. Customer Insights - Most e-commerce platforms showcase the performance data of their stores. Allowing businesses to have access to customer insights with ease through the usage of analytics. 
-
 ### 4. Lower Cost - The infrastructure needed to start an E-commerce business and advertisement costs (billboards, flyers, etc…) are significantly lower. Allowing E-commerce businesses to start with lower investment and operational costs. 
 
 ## Disadvantages
