@@ -4,6 +4,9 @@ Andrew Bloomenthal (2022) would define Electronic Commerce or E-commerce as the 
 
 # How does it work?
 The use of ICT to support a business's external relationships and interactions with people, organizations, and other businesses is the focus of e-commerce. According to Kütz (2016), mobile commerce, electronic funds transfers, internet marketing, online transaction processing, and automated data collection systems are just a handful of the technologies utilized in e-commerce. Most e-commerce typically use the Internet for at least one phase of the transaction's life cycle. To put it simply, customers visit a website or online store and make purchases using electronic payments. The merchant sends the products or renders the service after receiving the payment (Fuscaldo, 2022)
+
+#Types of E-Commerce
+
 # Advantages and Disadvantages
 ## Disadvantages
 ### 1. Unguaranteed Product Quality
