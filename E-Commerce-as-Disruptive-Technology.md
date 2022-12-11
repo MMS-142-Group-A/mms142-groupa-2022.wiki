@@ -13,7 +13,7 @@ Meanwhile, in the Philippines, it was revealed that e-commerce contributed 5.5 p
 
 _______________________
 # E-commerce as a Disruptive Technology
-Disruptive Technology is a process by which smaller companies create an opportunity to keep up with established businesses called the “incumbent” by offering cheaper products and services and catering to customers' needs which...(Larson, 2016). It has two types, Low-market disruption, which offers cheaper products and services, and the needs of the bottom of the market of its incumbent until it moves up in the market and caters to its incumbent mainstream market (Larson, 2016; Marketing Schools, 2020). Another type is called New-market disruption, which offers cheaper alternative products and services for the customers' needs that's been unserved (Marketing Schools, 2020).
+Disruptive Technology is a process by which smaller companies create an opportunity to keep up with established businesses called the “incumbent” by offering cheaper products and services and catering to customers' needs which.... It has two types, Low-market disruption, which offers cheaper products and services, and the needs of the bottom of the market of its incumbent until it moves up in the market and caters to its incumbent mainstream market (Larson, 2016; Marketing Schools, 2020). Another type is called New-market disruption, which offers cheaper alternative products and services for the customers' needs that's been unserved (Marketing Schools, 2020).
 
 As E-commerce offers products and services through Internet it fits into the category of disruptive innovation, for the following reasons:
 
