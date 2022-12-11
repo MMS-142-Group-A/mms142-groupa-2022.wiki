@@ -5,7 +5,15 @@ Andrew Bloomenthal (2022) would define Electronic Commerce or E-commerce as the 
 # How does it work?
 The use of ICT to support a business's external relationships and interactions with people, organizations, and other businesses is the focus of e-commerce. According to Kütz (2016), mobile commerce, electronic funds transfers, internet marketing, online transaction processing, and automated data collection systems are just a handful of the technologies utilized in e-commerce. Most e-commerce typically use the Internet for at least one phase of the transaction's life cycle. To put it simply, customers visit a website or online store and make purchases using electronic payments. The merchant sends the products or renders the service after receiving the payment (Fuscaldo, 2022)
 
-#Types of E-Commerce
+# Types of E-Commerce
+### Consumer to Consumer (C2C)
+C2C E-commerce refers to consumer-to-consumer transactions. Customers purchase goods from other customers through a third-party platform or business. Some examples of this are through the use of online auction-listing websites and selling applications. Some examples of these are eBay, Mercari, OLX, and Depop.
+
+### Consumer to Business (C2B)
+C2B E-commerce refers to consumer-to-business transactions. In this type of e-commerce model, the consumer provides value to the business. Consumers offer products or services to businesses in change for payment or other benefits. This type of E-commerce transaction allows the consumer and the business to have a mutually beneficial relationship. An example of this is an influencer promoting a business through the use of affiliate links. 
+
+### Consumer to Government (C2G)
+C2G E-Commerce refers to the consumer-to-government business model. This type of e-commerce bridges the gap between the citizens and the government. C2G e-commerce makes transactions with the government more accessible and convenient. An example of this is paying electricity bills through the use of e-commerce platforms like G-Cash. 
 
 # Advantages and Disadvantages
 ## Disadvantages
