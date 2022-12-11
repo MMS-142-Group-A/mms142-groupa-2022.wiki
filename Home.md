@@ -7,7 +7,7 @@ The use of ICT to support a business's external relationships and interactions w
 
 # Types of E-Commerce
 According to Bloomenthal, the types of E-Commerce can be distinguished by the parties that interact through the use of E-Commerce. Each of these types has its own usage and some are more prominent than others. 
-The 6 types of E-Commerce are
+The 6 types of E-Commerce are:
 
 ### Business to Consumer (B2C)
 The most common type of business model. B2C E-commerce means that the companies sell directly to the end-user. An example of this type of business is Amazon selling its products on its e-commerce website. Another is through the usage of their own website, such as Linus Tech Tip’s store. 
