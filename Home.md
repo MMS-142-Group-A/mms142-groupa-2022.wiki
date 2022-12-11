@@ -6,6 +6,9 @@ Andrew Bloomenthal (2022) would define Electronic Commerce or E-commerce as the 
 The use of ICT to support a business's external relationships and interactions with people, organizations, and other businesses is the focus of e-commerce. According to Kütz (2016), mobile commerce, electronic funds transfers, internet marketing, online transaction processing, and automated data collection systems are just a handful of the technologies utilized in e-commerce. Most e-commerce typically use the Internet for at least one phase of the transaction's life cycle. To put it simply, customers visit a website or online store and make purchases using electronic payments. The merchant sends the products or renders the service after receiving the payment (Fuscaldo, 2022)
 
 # Types of E-Commerce
+According to Bloomenthal, the types of E-Commerce can be distinguished by the parties that interact through the use of E-Commerce. Each of these types has its own usage and some are more prominent than others. 
+The 6 types of E-Commerce are
+
 ### Business to Consumer (B2C)
 The most common type of business model. B2C E-commerce means that the companies sell directly to the end-user. An example of this type of business is Amazon selling its products on its e-commerce website. Another is through the usage of their own website, such as Linus Tech Tip’s store. 
 
@@ -30,7 +33,7 @@ C2G E-Commerce refers to the consumer-to-government business model. This type of
 
 ### 2. Personalized Marketing - E-Commerce allows the personalization of content viewed by consumers. Recommendations of products based on prior inquiries and personalized messaging are examples of personalized marketing.
 
-### 3. Customer Insights - Most e-commerce platforms showcase the performance data of their stores. Allowing for businesses to have access to customer insights with ease through the usage of analytics. 
+### 3. Customer Insights - Most e-commerce platforms showcase the performance data of their stores. Allowing businesses to have access to customer insights with ease through the usage of analytics. 
 
 ### 4. Lower Cost - The infrastructure needed to start an E-commerce business and advertisement costs (billboards, flyers, etc…) are significantly lower. Allowing E-commerce businesses to start with lower investment and operational costs. 
 
