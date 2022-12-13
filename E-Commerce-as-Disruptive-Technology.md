@@ -38,7 +38,8 @@ Nowadays, many brands come up with mobile apps that not only give shoppers the a
 ***
 
 # The Impact of E-commerce on Physical Busines Establishments
-![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/wiki_images/EDT3.PNG)
+
+![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/Cath's%20visual%20aids_under%20E-commerce%20as%20a%20Disruptive%20Technology/e-com%20visual3.png)
       
 Conventional shopping used to be the predominant choice of consumers to purchase products. The increase in the use of E-commerce made it convenient for consumers to shop, which led some physical stores to close down. Online shopping thus caused a reduction in the number of jobs in the conventional sector. This creates an opportunity for small businesses to open up and introduce products using e-commerce, increasing the competition between small businesses and traditional stores. E-commerce is continuously growing and expanded over the years. It helped a lot of businesses establish their name, affecting society and people as a whole.
 
@@ -48,7 +49,7 @@ The impacts of e-commerce as a disruptive technology can be boiled down to three
 
 The rise of e-commerce revolutionized consumer behavior since consumers can control “where, when, and how to shop” (ESW, 2022). They don't need to worry about the “shopping hours” or “shop locations” of physical establishments to make transactions. When people come to online platforms, they know that they can access specific products that are unavailable in physical establishments due to the wider options and scope that e-commerce provides. Especially if they have no time to wander around the mall, they can rely on e-commerce for transactions (Meteor Space, 2022).
 
-![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/wiki_images/EDT4.PNG)
+![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/Cath's%20visual%20aids_under%20E-commerce%20as%20a%20Disruptive%20Technology/e-com%20visual4.png)
 
 With the consumer at the center of the system, the expectations of the consumers have also shifted. Similar to other online platforms, e-commerce is a learning system made to cater to individuals by learning from their activity within the interface to create a mindset that the shopping experience should be a personalized one. Such subconscious influence on their mindset creates a greater expectation of consumers to companies and other shops to make their experience personalized (ESW 2022). 
 
