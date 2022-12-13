@@ -8,22 +8,22 @@ E-commerce uses ICT to support a business' external relationships and interactio
 # The 6 Types of E-Commerce
 According to Bloomenthal, the types of E-Commerce can be distinguished by the parties that interact through E-Commerce. Each of these has its usage; some are more prominent than others.
 
-### Business to Consumer (B2C)
+### 1. Business to Consumer (B2C)
 The most common type of business model. B2C E-commerce means that the companies sell directly to the end-user. Amazon is an example of B2C as it sells its products on its e-commerce website. Another is through the use of their website, such as Linus Tech Tip’s store.
 
-### Business to Business (B2B)
+### 2. Business to Business (B2B)
 B2B E-commerce is the transaction of businesses to other businesses. An example would be sourcing products from manufacturers to wholesalers, such as selling shoes from a factory to a shop on an online platform. Nike and Adidas have their brand on online platforms such as Amazon may be an example of B2B. 
 
-### Business to Government (B2G)
+### 3. Business to Government (B2G)
 B2G E-commerce is the transaction of goods and services through e-commerce to federal, state, and local government bodies. Examples of such services include Mark 43 where one of their works has the optimization of a police cloud data system and Senseware where their service provides a complete IoT Technology Stack (includes devices, communications, protocols, cloud platform, and applications). 
 
-### Consumer to Consumer (C2C)
+### 4. Consumer to Consumer (C2C)
 C2C E-commerce refers to consumer-to-consumer transactions. Customers purchase goods from other customers through a third-party platform or business. Some examples of this are through the use of online auction-listing websites and selling applications. Some examples of these are eBay, Mercari, OLX, and Depop.
 
-### Consumer to Business (C2B)
+### 5. Consumer to Business (C2B)
 C2B E-commerce refers to consumer-to-business transactions. In this e-commerce model, the consumer provides value to the business. Consumers offer products or services to businesses in change for payment or other benefits. This type of E-commerce transaction allows the consumer and the business to have a mutually beneficial relationship. An example of this is an influencer promoting a business by using affiliate links. 
 
-### Consumer to Government (C2G)
+### 6. Consumer to Government (C2G)
 C2G E-Commerce refers to the consumer-to-government business model. This type of e-commerce bridges the gap between the citizens and the government. C2G e-commerce makes transactions with the government more accessible and convenient. An example of this is paying electricity bills through e-commerce platforms like G-Cash. 
 
 # Advantages and Disadvantages
