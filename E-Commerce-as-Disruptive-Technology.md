@@ -22,13 +22,13 @@ In the earliest years of e-commerce, websites like Amazon and eBay already exist
 
 Before the pandemic, Shopee was already making noise in the industry (The Manila Times, 2018). Still, these kinds of e-commerce websites didn't threaten physical business establishments. However, the pandemic changed how customers purchase products and avail services. Furthermore, a new normal strategy in businesses implements a safe way of contactless transactions to avoid the spread of the COVID-19 Virus. E-commerce ultimately helped keep the market running. Many companies produce their own online businesses. This phenomenon was evident in the rising share of digital retail trade in the global market from 14 percent pre-pandemic (2019) to 17 percent during the pandemic (2020) (UNCTAD, 2021). 
 
-![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/wiki_images/EDT1.PNG) 
+![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/Cath's%20visual%20aids_under%20E-commerce%20as%20a%20Disruptive%20Technology/e-com%20visual1.png)
 
 In the Philippines, e-commerce contributed 5.5 percent to the national economy. This allowed MSMEs to recover from the repercussions of the pandemic, as they were forced to stop their business operations (Humarang, 2022). Because of online business platforms, local businesses could resume operation and create new opportunities for new firms to enter the market. Hani (2021) stated in their article that e-commerce and the digital economy took the spot of one of the key engines of economic growth in the country, whereas, from 599 billion pesos in 2020, the contribution of e-commerce to GDP grew to 1.2 trillion pesos in 2022.
 
 Now, because of its convenience and popularity, from buy-and-sell websites and online live selling to applications like Lazada, Zalora, and FoodPanda. As e-commerce expands and grows, its sales increases to continue surpassing its incumbent.
 
-![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/wiki_images/EDT2.PNG)
+![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/Cath's%20visual%20aids_under%20E-commerce%20as%20a%20Disruptive%20Technology/e-com%20visual2.png)
 
 ### The emergence of new platforms for shopping apart from physical establishments changed the meaning of “shopping” (without completely replacing those physical establishments entirely) 
 As e-commerce continues to change consumer behavior and ultimately raise the expectations of purchasers, the very meaning of the term “shopping” gets redefined as brands continuously attempt to meet these expectations. Unlike before, when shoppers had to go to physical stores to browse through items and transact a purchase, e-commerce challenges the boundaries between physical stores and the online experience (ESW, 2022). Instead of there being two channels through which consumers can purchase products, most brands now offer a shopping experience that combines the old and the new to create an entirely redefined and far more convenient way of shopping (ESW, 2022). 
