@@ -9,7 +9,7 @@ Disruptive Technology is a process where smaller companies create an opportunity
 
 Disruptive technology is unnecessarily about upgrading services or products, it is the inclusion of what sustaining innovation is. 
 
-Unlike Sustaining innovation that upgrades sevices or products, Disruptive innovation is the creation of new services or products that are simple and cheap, which meet the needs of customers, that results in their high availability in the market. E-commerce goes the same flow as innovation. Compared to physical shopping in establishments, it offers accessibility to transactions conveniently; a kind of service that consumers need. E-commerce's coherence is evident through…
+Disruptive innovation is the creation of new services or products that are simple and cheap, which meet the needs of customers, that results in their high availability in the market. E-commerce goes the same flow as innovation. Compared to physical shopping in establishments, it offers accessibility to transactions conveniently; a kind of service that consumers need. E-commerce's coherence is evident through…
 
 * Shopping without worrying about the schedules of physical stores and leaving the comfort of their home (Malloy, 2019).
 * Much cheaper products compared to the products available in malls and/or offers a variety of much cheaper alternatives  (Malloy, 2019).
